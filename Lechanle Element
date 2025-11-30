@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Das Leclanché-Element – Interaktive Lernseite</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #e9f4ff;
+            color: #222;
+        }
+
+        header {
+            background: #0066aa;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #bbb;
+        }
+
+        h2 {
+            color: #005a96;
+        }
+
+        .imgbox img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        .reaction {
+            background: #f2fbff;
+            padding: 15px;
+            border-left: 5px solid #0099cc;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #003c61;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        a.button {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #0088cc;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a.button:hover {
+            background: #006fa8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Das Leclanché-Element</h1>
+    <p>Eine interaktive digitale Lernseite</p>
+</header>
+
+<section>
+    <h2>1. Aufbau</h2>
+    <p>Das Leclanché-Element ist ein klassischer Batterietyp und besteht aus:</p>
+    <ul>
+        <li><b>Zinkbecher</b> – dient als Anode</li>
+        <li><b>Kohle-Stab</b> (Graphit) – dient als Kathode</li>
+        <li><b>Mangandioxid</b> – Umgebungsstoff der Kathode</li>
+        <li><b>Elektrolyt</b> – Ammoniumchlorid (Salmiaklösung)</li>
+        <li><b>Poröser Topf</b> – trennt Elektrolyt und Kathode</li>
+    </ul>
+
+    <div class="imgbox">
+        <img src="leclanche-aufbau.png" alt="Aufbau des Leclanché-Elements (hier eigene Grafik einfügen)">
+    </div>
+</section>
+
+<section>
+    <h2>2. Reaktionen (Anode / Kathode / Gesamtreaktion)</h2>
+
+    <div class="reaction">
+        <b>Anode (Oxidation):</b><br>
+        Zn → Zn²⁺ + 2e⁻
+    </div>
+
+    <div class="reaction">
+        <b>Kathode (Reduktion):</b><br>
+        2 MnO₂ + 2e⁻ + 2 NH₄⁺ → Mn₂O₃ + 2 NH₃ + H₂O
+    </div>
+
+    <div class="reaction">
+        <b>Gesamtreaktion (vereinfacht):</b><br>
+        Zn + 2 MnO₂ → Zn²⁺ + Mn₂O₃
+    </div>
+
+    <p><i>Tipp: Du kannst hier auch eine eigene Audioerklärung einbauen.</i></p>
+</section>
+
+<section>
+    <h2>3. Bedeutung im Alltag</h2>
+    <p>Das Leclanché-Element war eine der ersten industriell erfolgreichen Batterien der Welt.
+        Auch heute findet man es noch in:</p>
+
+    <ul>
+        <li>Fernbedienungen</li>
+        <li>Taschenlampen</li>
+        <li>Wanduhren</li>
+        <li>Einfachen elektronischen Geräten</li>
+    </ul>
+
+    <p>Seine Erfindung im Jahr 1866 legte den Grundstein für moderne mobile Energiequellen.</p>
+</section>
+
+<section>
+    <h2>4. Externe Animation</h2>
+    <p>Hier findest du eine anschauliche Animation zum Elektronenfluss in einer Zink-Kohle-Batterie:</p>
+
+    <a class="button" target="_blank" href="https://www.youtube.com/results?search_query=leclanch%C3%A9+element+animation">
+        Animation ansehen
+    </a>
+</section>
+
+<section>
+    <h2>5. Quellen</h2>
+    <ul>
+        <li>Cornelsen Chemie – Batteriearten</li>
+        <li>Wikipedia – Leclanché-Element</li>
+        <li>Eigene Grafiken & Notizen</li>
+        <li>Leifheit, Allgemeine Elektrochemie (2023)</li>
+    </ul>
+</section>
+
+<footer>
+    © 2025 – Dein Name – Projektarbeit „Digitales Schülerprodukt“
+</footer>
+
+</body>
+</html>
